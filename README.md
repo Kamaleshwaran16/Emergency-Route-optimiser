@@ -11,7 +11,7 @@ Emergency Route Optimizer (ERO) is an intuitive web app that delivers lightning-
 - **Integrated Hospital Network:** Quickly redirects to nearby facilities in case of reroute.
 
 ###  Live Demo
-See it in action: [Emergency Route Optimizer Demo](https://ashwinselvaraj-19.github.io/ERO/)
+See it in action:
 
 ###  Project Structure
 ERO/
